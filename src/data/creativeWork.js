@@ -153,7 +153,7 @@ export const creativeApplications = {
     {
       id: 'films',
       title: 'Original music-synchronized short films',
-      body: 'Original scores timed to the picture with cue sheets, so cuts, hits and loops land on the beat.',
+      body: 'Original scores timed to the picture with cue sheets, so cuts, hits and loops land on the beat. Custom sonic identities and sound design can be commissioned separately.',
     },
   ],
   // Sample Co. is the fictional client used by the Sandbox's spec-ad templates.

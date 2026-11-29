@@ -12,7 +12,7 @@ Role: Creative Technologist & AI Builder
 
 I turn ambitious ideas into software and interactive experiences.
 
-I help founders and creative teams build custom tools, playable demos and cinematic web experiences. I direct AI agents across implementation and creative production, then review, test and refine the result.
+I help founders and creative teams build custom tools, playable demos, cinematic web experiences and original sound. I direct AI agents across implementation and production, then review, test and refine the result.
 
 Availability: Open to scoped commissions and agency overflow.
 
@@ -51,7 +51,7 @@ Where it applies:
 - Cinematic product launches & spec advertising: Camera-led product films with end cards and store-ready loops, built on reusable spec-ad templates.
 - Interactive brand experiences: 3D scenes that run in the browser, so a launch can be something people explore, not only watch.
 - Data-driven animations: Prices, growth curves or timelines drive the camera and the pacing, the way the chart drove GMErica.
-- Original music-synchronized short films: Original scores timed to the picture with cue sheets, so cuts, hits and loops land on the beat.
+- Original music-synchronized short films: Original scores timed to the picture with cue sheets, so cuts, hits and loops land on the beat. Custom sonic identities and sound design can be commissioned separately.
 Weight of Gold, a Sandbox spec-ad template, rendered for Sample Co., a fictional client. It is a template demonstration, not client work.
 
 Flagship project:
@@ -106,8 +106,8 @@ Major projects:
   My decisions: My tool design keeps composition as data, rendering deterministic and the language model outside the engine.
   AI contributions: Agents compose through nine MCP tools. The engine validates their inputs and renders the audio.
   Verification: The documented proof includes pinned GLASS//FIRE audio tests, SHA-256 render provenance and a clean-room package test in CI.
-  Working result: The v0.7 public beta provides an instrument and rendering tool for coding agents. GLASS//FIRE is the earlier v0.6 proof.
-  Useful for: Creative tools, MCP integrations and reproducible media workflows.
+  Working result: The v0.7 public beta provides an instrument and rendering tool for coding agents. The separate private studio explores original physical instruments and recursive sampling; GLASS//FIRE remains the earlier public proof.
+  Useful for: Creative tools, MCP integrations, original sound production and reproducible media workflows.
   Tags: Node.js, TypeScript, Model Context Protocol, FluidSynth, FFmpeg, Deterministic rendering, CC0 sound packs
   Visual artifacts: /media/daemonv12/glass-fire-poster-1280.jpg
   Operational flow: Connect one workspace → Compose as data → Process + automate → Render WAV, MP3, stems → Analyze the result
@@ -141,6 +141,30 @@ Supporting projects:
   Live: Play live (https://xibalba.pages.dev)
 
 Lab:
+- ENM Studio: ENM Studio combines procedural 3D scenes, camera choreography, original sound and cue-driven production. ONE SHOT is a published film, while BRUMA is a character and film study still under owner review.
+  Status: Creative R&D
+  Proof: Reusable visual and audio tools can support ambitious original storytelling.
+  Hard part: Coordinating camera movement, character motion, scene transitions and score timing.
+  How it was built: Three.js scene descriptions, procedural assets, original music and frame-level review under Sergio’s creative direction.
+  Tags: Three.js, Creative direction, Original sound, Procedural animation
+  Visual artifacts: Creative R&D
+  Public links: none published yet
+- THE DAEMON CRATE: A private sound research archive exploring procedural instruments, original compositions, recursive sampling and voice-derived instruments. PALEO LAB v1.0.0 preserves two owner-approved recordings, alternate versions, scores, stems and verifiable sampler cuts. FRECUENCIA CERO explores original spoken performances and their transformations.
+  Status: Private research
+  Proof: Creative source material can become a reusable, traceable instrument and recording library.
+  Hard part: Preserving source genealogy and reproducibility across new compositions without exposing private recordings.
+  How it was built: Agent-directed composition, deterministic DSP, physical modeling, checksums and human listening reviews. The archive is separate from the public DaemonV12 engine.
+  Tags: Physical modeling, Recursive sampling, Audio provenance
+  Visual artifacts: Private research
+  Public links: none published yet
+- RESONANCE: RESONANCE investigates how acoustic fingerprints change under different operating conditions, using local signal processing, reference comparisons and controlled experiments. Separate from the DAEMON music engine; no validated diagnosis or calibrated measurement claims.
+  Status: Gate 00 · private prototype
+  Proof: An experimental workflow for repeatable audio measurements and transparent spectral comparisons.
+  Hard part: Distinguishing meaningful acoustic changes from distance, gain, noise and normal operating variation.
+  How it was built: Browser-based microphone and audio-file analysis, frequency-domain features, transparent comparison metrics and synthetic test signals. Real-world validation is a future research gate.
+  Tags: Acoustics, DSP, Signal intelligence
+  Visual artifacts: Gate 00 · private prototype
+  Public links: none published yet
 - Danger Close: A tactical browser survival game about piloting a salvage drone through dead zones, collecting resources, surviving enemy pressure, and upgrading hardware between runs.
   Status: Live game
   Current status: Live playable prototype
@@ -189,12 +213,14 @@ Send the idea, who it is for, what needs to work, and your timeline. We can defi
 Contact routes:
 - Launch Polish Sprint: A focused pass on an existing demo or web experience: responsive layout, motion, interaction and presentation, checked at agreed screen sizes. Send the link, rough edges, deadline and ready assets/access. We agree the deliverable and quote first; a 48-hour turnaround depends on a confirmed small scope and everything being ready. mailto:matasergio741@gmail.com?subject=Launch%20Polish%20Sprint%20for%20Sergio&body=Hi%20Sergio%2C%0A%0AI%20would%20like%20to%20scope%20a%20Launch%20Polish%20Sprint%20and%20receive%20a%20quote.%0A%0AProduct%20link%3A%0A%0AWhat%20feels%20unfinished%3A%0A%0AAudience%20and%20required%20behavior%3A%0A%0AReady%20assets%20and%20access%3A%0A%0ALaunch%20or%20demo%20date%3A%0A%0AIf%20a%2048-hour%20turnaround%20is%20possible%20for%20this%20scope%2C%20please%20confirm%20after%20review.%0A
 - Prototype / Tool Sprint: One working prototype, custom tool or AI-assisted workflow with agreed acceptance checks and a handoff. Send the idea, audience, required behavior, stack and timeline. We define a paid first step and quote after reviewing the scope. mailto:matasergio741@gmail.com?subject=AI%20Build%20Sprint%20for%20Sergio&body=Hi%20Sergio%2C%0A%0AI%20would%20like%20to%20scope%20a%20prototype%20or%20custom%20tool%20and%20receive%20a%20quote.%0A%0AThe%20feature%2C%20prototype%20or%20workflow%3A%0A%0AWho%20it%20is%20for%3A%0A%0AWhat%20done%20looks%20like%3A%0A%0AStack%20and%20timeline%3A%0A%0AExisting%20tools%2C%20sample%20inputs%20and%20available%20access%3A%0A
+- Original Sound & Sonic Identity: Custom instrumental soundtracks, sonic logos, jingles and sound design for films, games or product launches. Share the intended feeling, audience, duration and picture or references. We agree a paid scope, revision allowance and usage terms before production. mailto:matasergio741@gmail.com?subject=Original%20sound%20project%20with%20Sergio&body=Hi%20Sergio%2C%0A%0AI%20would%20like%20to%20discuss%20an%20original%20sound%20project.%0A%0AProject%20and%20audience%3A%0AMood%20or%20musical%20direction%3A%0ADuration%20and%20delivery%20format%3A%0APicture%20or%20references%3A%0AIntended%20use%20and%20rights%20needed%3A%0ATimeline%3A%0A
 - Interactive experiences, cinematic launch work & data visualization: mailto:matasergio741@gmail.com?subject=Creative%20production%20inquiry%20for%20Sergio&body=Hi%20Sergio%2C%0A%0AI%20would%20like%20to%20discuss%20an%20interactive%20experience%2C%20cinematic%20launch%20project%20or%20data-driven%20visualization.%0A%0AProject%20and%20audience%3A%0A%0AWhat%20the%20audience%20should%20see%2C%20hear%20or%20do%3A%0A%0AAvailable%20assets%20or%20data%3A%0A%0ADelivery%20format%20and%20timeline%3A%0A
 - Agency overflow / frontend implementation: mailto:matasergio741@gmail.com?subject=Agency%20overflow%20work%20for%20Sergio&body=Hi%20Sergio%2C%0A%0AI%20am%20looking%20for%20implementation%20help%20on%20an%20existing%20project.%0A%0AProject%20link%20and%20audience%3A%0A%0AStack%3A%0A%0AWork%20needed%3A%0A%0AAcceptance%20criteria%20and%20handoff%3A%0A%0AAvailable%20assets%20and%20access%3A%0A%0ATimeline%3A%0A%0APlease%20suggest%20a%20focused%20first%20task%20and%20quote%20after%20reviewing%20the%20scope.%0A
 
 Available commission work:
 - Interactive demos & launch experiences: Playable browser concepts, cinematic web presentation and launch polish.
 - Custom tools & AI workflows: Focused prototypes, creative tools and reviewed workflows with clear inputs and outputs.
+- Original audio & sonic identity: Custom scores, sonic logos and procedural sound design for product films, interactive experiences and games; scoped usage terms for each commission.
 - Frontend implementation & agency overflow: Responsive interfaces, interaction fixes and a defined task delivered into an existing project.
 
 Proof signals:
@@ -211,6 +237,7 @@ Hireable capabilities:
 - 3D web interfaces with Three.js and React Three Fiber
 - AI-assisted workflow implementation
 - MCP servers and tools for coding agents
+- Original soundtracks and procedural sound design
 - Automated testing with unit tests and Playwright
 - Cloudflare Workers, D1, and R2 systems
 - Review workflows and deterministic PDF generation
