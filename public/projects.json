@@ -23,6 +23,14 @@
       "href": "mailto:matasergio741@gmail.com?subject=AI%20Build%20Sprint%20for%20Sergio&body=Hi%20Sergio%2C%0A%0AI%20would%20like%20to%20scope%20a%20prototype%20or%20custom%20tool%20and%20receive%20a%20quote.%0A%0AThe%20feature%2C%20prototype%20or%20workflow%3A%0A%0AWho%20it%20is%20for%3A%0A%0AWhat%20done%20looks%20like%3A%0A%0AStack%20and%20timeline%3A%0A%0AExisting%20tools%2C%20sample%20inputs%20and%20available%20access%3A%0A"
     },
     {
+      "id": "sonic-production",
+      "label": "Original Sound & Sonic Identity",
+      "summary": "Custom instrumental soundtracks, sonic logos, jingles and sound design for films, games or product launches. Share the intended feeling, audience, duration and picture or references. We agree a paid scope, revision allowance and usage terms before production.",
+      "action": "Scope an original sound project",
+      "subject": "Original sound project with Sergio",
+      "href": "mailto:matasergio741@gmail.com?subject=Original%20sound%20project%20with%20Sergio&body=Hi%20Sergio%2C%0A%0AI%20would%20like%20to%20discuss%20an%20original%20sound%20project.%0A%0AProject%20and%20audience%3A%0AMood%20or%20musical%20direction%3A%0ADuration%20and%20delivery%20format%3A%0APicture%20or%20references%3A%0AIntended%20use%20and%20rights%20needed%3A%0ATimeline%3A%0A"
+    },
+    {
       "id": "creative-production",
       "label": "Interactive experiences, cinematic launch work & data visualization",
       "subject": "Creative production inquiry for Sergio",
@@ -40,6 +48,7 @@
     "3D web interfaces with Three.js and React Three Fiber",
     "AI-assisted workflow implementation",
     "MCP servers and tools for coding agents",
+    "Original soundtracks and procedural sound design",
     "Automated testing with unit tests and Playwright",
     "Cloudflare Workers, D1, and R2 systems",
     "Review workflows and deterministic PDF generation",
@@ -54,6 +63,10 @@
     {
       "title": "Custom tools & AI workflows",
       "description": "Focused prototypes, creative tools and reviewed workflows with clear inputs and outputs."
+    },
+    {
+      "title": "Original audio & sonic identity",
+      "description": "Custom scores, sonic logos and procedural sound design for product films, interactive experiences and games; scoped usage terms for each commission."
     },
     {
       "title": "Frontend implementation & agency overflow",
@@ -132,7 +145,7 @@
       "readoutNote": "As labelled on the poster: ride path smoothed, big days given more track."
     }
   ],
-  "projectCount": 9,
+  "projectCount": 12,
   "projects": [
     {
       "id": "shoot-the-moon",
@@ -392,8 +405,8 @@
         "decisions": "My tool design keeps composition as data, rendering deterministic and the language model outside the engine.",
         "aiRole": "Agents compose through nine MCP tools. The engine validates their inputs and renders the audio.",
         "verification": "The documented proof includes pinned GLASS//FIRE audio tests, SHA-256 render provenance and a clean-room package test in CI.",
-        "result": "The v0.7 public beta provides an instrument and rendering tool for coding agents. GLASS//FIRE is the earlier v0.6 proof.",
-        "buyerUse": "Creative tools, MCP integrations and reproducible media workflows."
+        "result": "The v0.7 public beta provides an instrument and rendering tool for coding agents. The separate private studio explores original physical instruments and recursive sampling; GLASS//FIRE remains the earlier public proof.",
+        "buyerUse": "Creative tools, MCP integrations, original sound production and reproducible media workflows."
       },
       "visualArtifact": {
         "type": "poster",
@@ -575,6 +588,115 @@
           "label": "Play live",
           "href": "https://xibalba.pages.dev"
         },
+        "source": null,
+        "caseStudy": null
+      }
+    },
+    {
+      "id": "enm-studio",
+      "name": "ENM Studio",
+      "tier": "lab",
+      "category": "Procedural cinematics / original sound",
+      "status": "Creative R&D",
+      "summary": "ENM Studio combines procedural 3D scenes, camera choreography, original sound and cue-driven production. ONE SHOT is a published film, while BRUMA is a character and film study still under owner review.",
+      "oneLiner": "Original screen worlds, procedural 3D characters and bespoke soundtracks. ONE SHOT is a published continuous-camera film; BRUMA is a mammoth character and music-synced film study.",
+      "whatItProves": "Reusable visual and audio tools can support ambitious original storytelling.",
+      "hardPart": "Coordinating camera movement, character motion, scene transitions and score timing.",
+      "howItWasBuilt": "Three.js scene descriptions, procedural assets, original music and frame-level review under Sergio’s creative direction.",
+      "visualArtifact": {
+        "type": "intentional-status",
+        "status": "Creative R&D"
+      },
+      "tags": [
+        "Three.js",
+        "Creative direction",
+        "Original sound",
+        "Procedural animation"
+      ],
+      "proofSignals": [
+        "Published ONE SHOT film",
+        "BRUMA character and motion study",
+        "Procedural 3D and original sound"
+      ],
+      "hireableCapabilities": [
+        "Cinematic product films",
+        "Original soundtracks",
+        "Interactive 3D experiences"
+      ],
+      "links": {
+        "live": null,
+        "source": null,
+        "caseStudy": null
+      }
+    },
+    {
+      "id": "daemon-crate",
+      "name": "THE DAEMON CRATE",
+      "tier": "lab",
+      "category": "Private music research / original sound archives",
+      "status": "Private research",
+      "summary": "A private sound research archive exploring procedural instruments, original compositions, recursive sampling and voice-derived instruments. PALEO LAB v1.0.0 preserves two owner-approved recordings, alternate versions, scores, stems and verifiable sampler cuts. FRECUENCIA CERO explores original spoken performances and their transformations.",
+      "oneLiner": "PALEO LAB imagines prehistoric instruments from physical models; FRECUENCIA CERO transforms original spoken performances into new sounds and stories.",
+      "whatItProves": "Creative source material can become a reusable, traceable instrument and recording library.",
+      "hardPart": "Preserving source genealogy and reproducibility across new compositions without exposing private recordings.",
+      "howItWasBuilt": "Agent-directed composition, deterministic DSP, physical modeling, checksums and human listening reviews. The archive is separate from the public DaemonV12 engine.",
+      "visualArtifact": {
+        "type": "intentional-status",
+        "status": "Private research"
+      },
+      "tags": [
+        "Physical modeling",
+        "Recursive sampling",
+        "Audio provenance"
+      ],
+      "proofSignals": [
+        "PALEO LAB frozen release",
+        "Source genealogy and reproducible renders",
+        "Original voice-derived instrument experiments"
+      ],
+      "hireableCapabilities": [
+        "Custom instrument design",
+        "Original soundtrack production",
+        "Audio DSP"
+      ],
+      "links": {
+        "live": null,
+        "source": null,
+        "caseStudy": null
+      }
+    },
+    {
+      "id": "resonance",
+      "name": "RESONANCE",
+      "tier": "lab",
+      "category": "Acoustic research / signal intelligence",
+      "status": "Gate 00 · private prototype",
+      "summary": "RESONANCE investigates how acoustic fingerprints change under different operating conditions, using local signal processing, reference comparisons and controlled experiments. Separate from the DAEMON music engine; no validated diagnosis or calibrated measurement claims.",
+      "oneLiner": "Operation SIGINT: a private microphone-based prototype to capture acoustic signatures and compare recordings. Research only, not a fault detector.",
+      "whatItProves": "An experimental workflow for repeatable audio measurements and transparent spectral comparisons.",
+      "hardPart": "Distinguishing meaningful acoustic changes from distance, gain, noise and normal operating variation.",
+      "howItWasBuilt": "Browser-based microphone and audio-file analysis, frequency-domain features, transparent comparison metrics and synthetic test signals. Real-world validation is a future research gate.",
+      "visualArtifact": {
+        "type": "intentional-status",
+        "status": "Gate 00 · private prototype"
+      },
+      "tags": [
+        "Acoustics",
+        "DSP",
+        "Signal intelligence"
+      ],
+      "proofSignals": [
+        "Local processing",
+        "Transparent spectral comparisons",
+        "Synthetic validation only"
+      ],
+      "hireableCapabilities": [
+        "Signal processing research",
+        "Experimental browser tools",
+        "Data visualization"
+      ],
+      "links": {
+        "live": null,
         "source": null,
         "caseStudy": null
       }

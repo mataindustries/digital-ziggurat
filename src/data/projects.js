@@ -21,7 +21,7 @@ export const siteMeta = {
     'Creative Technologist & AI Builder in Los Angeles. Custom software, interactive experiences, prototypes and creative tools, with tested browser-game and media work. Open to commissions and agency overflow.',
   heroHeadline: 'I turn ambitious ideas into software and interactive experiences.',
   heroSummary:
-    'I help founders and creative teams build custom tools, playable demos and cinematic web experiences. I direct AI agents across implementation and creative production, then review, test and refine the result.',
+    'I help founders and creative teams build custom tools, playable demos, cinematic web experiences and original sound. I direct AI agents across implementation and production, then review, test and refine the result.',
   commissionCta: 'Tell me what you want to build',
   workCta: 'Explore the work',
   contactHeading: 'What do you want to bring to life?',
@@ -108,6 +108,25 @@ Existing tools, sample inputs and available access:
 `,
   },
   {
+    id: 'sonic-production',
+    label: 'Original Sound & Sonic Identity',
+    summary:
+      'Custom instrumental soundtracks, sonic logos, jingles and sound design for films, games or product launches. Share the intended feeling, audience, duration and picture or references. We agree a paid scope, revision allowance and usage terms before production.',
+    action: 'Scope an original sound project',
+    subject: 'Original sound project with Sergio',
+    body: `Hi Sergio,
+
+I would like to discuss an original sound project.
+
+Project and audience:
+Mood or musical direction:
+Duration and delivery format:
+Picture or references:
+Intended use and rights needed:
+Timeline:
+`,
+  },
+  {
     id: 'creative-production',
     label: 'Interactive experiences, cinematic launch work & data visualization',
     subject: 'Creative production inquiry for Sergio',
@@ -159,6 +178,11 @@ export const implementationServices = [
     title: 'Custom tools & AI workflows',
     description:
       'Focused prototypes, creative tools and reviewed workflows with clear inputs and outputs.',
+  },
+  {
+    title: 'Original audio & sonic identity',
+    description:
+      'Custom scores, sonic logos and procedural sound design for product films, interactive experiences and games; scoped usage terms for each commission.',
   },
   {
     title: 'Frontend implementation & agency overflow',
@@ -495,8 +519,8 @@ export const projects = [
       decisions: 'My tool design keeps composition as data, rendering deterministic and the language model outside the engine.',
       aiRole: 'Agents compose through nine MCP tools. The engine validates their inputs and renders the audio.',
       verification: 'The documented proof includes pinned GLASS//FIRE audio tests, SHA-256 render provenance and a clean-room package test in CI.',
-      result: 'The v0.7 public beta provides an instrument and rendering tool for coding agents. GLASS//FIRE is the earlier v0.6 proof.',
-      buyerUse: 'Creative tools, MCP integrations and reproducible media workflows.',
+      result: 'The v0.7 public beta provides an instrument and rendering tool for coding agents. The separate private studio explores original physical instruments and recursive sampling; GLASS//FIRE remains the earlier public proof.',
+      buyerUse: 'Creative tools, MCP integrations, original sound production and reproducible media workflows.',
     },
     tier: 'major',
     subtitle: 'Coding agents have code tools. DaemonV12 gives them instruments.',
@@ -837,6 +861,57 @@ export const projects = [
     },
   },
   {
+    id: 'enm-studio',
+    name: 'ENM Studio',
+    tier: 'lab',
+    category: 'Procedural cinematics / original sound',
+    oneLiner: 'Original screen worlds, procedural 3D characters and bespoke soundtracks. ONE SHOT is a published continuous-camera film; BRUMA is a mammoth character and music-synced film study.',
+    description: 'ENM Studio combines procedural 3D scenes, camera choreography, original sound and cue-driven production. ONE SHOT is a published film, while BRUMA is a character and film study still under owner review.',
+    proves: 'Reusable visual and audio tools can support ambitious original storytelling.',
+    hardPart: 'Coordinating camera movement, character motion, scene transitions and score timing.',
+    howBuilt: 'Three.js scene descriptions, procedural assets, original music and frame-level review under Sergio’s creative direction.',
+    status: 'Creative R&D',
+    statusTone: 'cyan',
+    proofSignals: ['Published ONE SHOT film', 'BRUMA character and motion study', 'Procedural 3D and original sound'],
+    tags: ['Three.js', 'Creative direction', 'Original sound', 'Procedural animation'],
+    hireableCapabilities: ['Cinematic product films', 'Original soundtracks', 'Interactive 3D experiences'],
+    links: { live: null, source: null, caseStudy: null },
+  },
+  {
+    id: 'daemon-crate',
+    name: 'THE DAEMON CRATE',
+    tier: 'lab',
+    category: 'Private music research / original sound archives',
+    oneLiner: 'PALEO LAB imagines prehistoric instruments from physical models; FRECUENCIA CERO transforms original spoken performances into new sounds and stories.',
+    description: 'A private sound research archive exploring procedural instruments, original compositions, recursive sampling and voice-derived instruments. PALEO LAB v1.0.0 preserves two owner-approved recordings, alternate versions, scores, stems and verifiable sampler cuts. FRECUENCIA CERO explores original spoken performances and their transformations.',
+    proves: 'Creative source material can become a reusable, traceable instrument and recording library.',
+    hardPart: 'Preserving source genealogy and reproducibility across new compositions without exposing private recordings.',
+    howBuilt: 'Agent-directed composition, deterministic DSP, physical modeling, checksums and human listening reviews. The archive is separate from the public DaemonV12 engine.',
+    status: 'Private research',
+    statusTone: 'violet',
+    proofSignals: ['PALEO LAB frozen release', 'Source genealogy and reproducible renders', 'Original voice-derived instrument experiments'],
+    hireableCapabilities: ['Custom instrument design', 'Original soundtrack production', 'Audio DSP'],
+    tags: ['Physical modeling', 'Recursive sampling', 'Audio provenance'],
+    links: { live: null, source: null, caseStudy: null },
+  },
+  {
+    id: 'resonance',
+    name: 'RESONANCE',
+    tier: 'lab',
+    category: 'Acoustic research / signal intelligence',
+    oneLiner: 'Operation SIGINT: a private microphone-based prototype to capture acoustic signatures and compare recordings. Research only, not a fault detector.',
+    description: 'RESONANCE investigates how acoustic fingerprints change under different operating conditions, using local signal processing, reference comparisons and controlled experiments. Separate from the DAEMON music engine; no validated diagnosis or calibrated measurement claims.',
+    proves: 'An experimental workflow for repeatable audio measurements and transparent spectral comparisons.',
+    hardPart: 'Distinguishing meaningful acoustic changes from distance, gain, noise and normal operating variation.',
+    howBuilt: 'Browser-based microphone and audio-file analysis, frequency-domain features, transparent comparison metrics and synthetic test signals. Real-world validation is a future research gate.',
+    status: 'Gate 00 · private prototype',
+    statusTone: 'amber',
+    proofSignals: ['Local processing', 'Transparent spectral comparisons', 'Synthetic validation only'],
+    hireableCapabilities: ['Signal processing research', 'Experimental browser tools', 'Data visualization'],
+    tags: ['Acoustics', 'DSP', 'Signal intelligence'],
+    links: { live: null, source: null, caseStudy: null },
+  },
+  {
     id: 'danger-close',
     name: 'Danger Close',
     tier: 'lab',
@@ -1034,6 +1109,7 @@ export const hireableCapabilities = [
   '3D web interfaces with Three.js and React Three Fiber',
   'AI-assisted workflow implementation',
   'MCP servers and tools for coding agents',
+  'Original soundtracks and procedural sound design',
   'Automated testing with unit tests and Playwright',
   'Cloudflare Workers, D1, and R2 systems',
   'Review workflows and deterministic PDF generation',
