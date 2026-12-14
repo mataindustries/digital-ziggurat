@@ -3888,7 +3888,8 @@ p {
   border-width: 0 2px 2px 0;
 }
 
-.gmerica__poster img {
+.gmerica__poster img,
+.gmerica__poster video {
   display: block;
   width: 100%;
   height: auto;

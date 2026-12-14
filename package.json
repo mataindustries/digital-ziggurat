@@ -12,7 +12,9 @@
     "check:dead-channel:release": "node scripts/check-dead-channel.mjs --release",
     "check:dead-channel:film": "node scripts/check-dead-channel.mjs --release --require-film",
     "preview": "vite preview",
-    "build:release": "npm run check:dead-channel:release && npm run build"
+    "build:release": "npm run check:dead-channel:release && npm run build && node scripts/check-public-release.mjs --release",
+    "prepare:parallax": "node scripts/prepare-parallax.mjs",
+    "check:public": "node scripts/check-public-release.mjs"
   },
   "dependencies": {
     "@vitejs/plugin-react": "^4.3.4",

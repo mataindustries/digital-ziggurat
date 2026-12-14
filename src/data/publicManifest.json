@@ -1,0 +1,34 @@
+{
+  "purpose": "Public-safe asset manifest for ziggurat.pages.dev. Listening approval is not public distribution approval: only assets listed under 'public' may be served from this site. Everything else stays inside the authenticated private experience.",
+  "updated": "2026-12-14",
+  "experience": {
+    "label": "Enter the Experience",
+    "url": "https://enm-ziggurat-stage.matasergio741.workers.dev/",
+    "access": "Cloudflare Access (owner-approved identities only). No restricted media is linked or embedded from this site."
+  },
+  "public": [
+    {
+      "key": "parallax-commercial",
+      "title": "PARALLAX",
+      "edition": "Music and mechanical Foley",
+      "authorization": "Owner, 2026-12-14: authorized for public-facing portfolio and commercial outreach.",
+      "source": {
+        "file": "PARALLAX-Final-Music-and-Mechanical-Foley.mp4",
+        "drive_id": "1uUj3qDJJAVdw3IsEHQwZFlvRnS_ssNhv",
+        "bytes": 21062141,
+        "sha256": "002b3513de66c8bab5883b7ad273287fcbba3cfe12d935b6d369a5825aac8ed2"
+      },
+      "path": "/media/parallax/parallax-music-foley.mp4",
+      "poster": "/media/parallax/parallax-poster.webp",
+      "video": { "width": 1080, "height": 1920, "fps": 24, "frames": 288, "seconds": 12, "audio": "stereo AAC" }
+    }
+  ],
+  "never_public": [
+    "Stems, multitracks and REAPER sessions (any *.flac, *.wav, Stems/ folder)",
+    "Masters and music-only mixes, including Tiempo-Prestado-*.wav and Music-only.wav",
+    "Raw instrument recordings, proprietary samples and browser instrument packs",
+    "Voice and vocal material, talkbox and archival recordings",
+    "Records approved for listening only (DIAMOND LANE, EL TAMBOR MANDA, PULSO CLANDESTINO, JEVONS, ERROR HUMANO, BEFORE THE THUNDER, 25 PUNTOS)",
+    "Any media route of the private experience (/m/<id>, /catalog) or copy of its bytes"
+  ]
+}

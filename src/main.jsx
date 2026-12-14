@@ -23,6 +23,7 @@ import {
   lockBodyScroll,
 } from './shared';
 import { deadChannelArchived } from './data/deadChannelPublication';
+import publicManifest from './data/publicManifest.json';
 import {
   behindTheBuild,
   creativeApplications,
@@ -360,11 +361,23 @@ function Hero() {
           <h1 id="hero-title">{siteMeta.heroHeadline}</h1>
           <p className="hero-subhead">{siteMeta.heroSummary}</p>
           <div className="hero-actions">
-            <a className="button button-primary" href="#contact">
-              {siteMeta.commissionCta}
+            <a
+              className="button button-primary"
+              href={publicManifest.experience.url}
+              data-track="enter_experience"
+              data-track-label="Enter the Experience"
+              data-track-location="hero"
+            >
+              {publicManifest.experience.label}
             </a>
-            <a className="button button-outline" href="#latest-creative-work">
-              Latest creative work
+            <a
+              className="button button-outline"
+              href="#contact"
+              data-track="hire_click"
+              data-track-label="Hire ENM Studio"
+              data-track-location="hero"
+            >
+              Hire ENM Studio
             </a>
             <a className="button button-secondary" href="#shoot-the-moon">
               {siteMeta.workCta}
@@ -383,6 +396,83 @@ function Hero() {
           <Ziggurat />
         </div>
       </div>
+    </section>
+  );
+}
+
+const parallax = publicManifest.public.find((asset) => asset.key === 'parallax-commercial');
+
+// PARALLAX is the only exhibition film cleared for public distribution (see publicManifest.json).
+// It reuses the Latest Creative Work layout; the film is staged by scripts/prepare-parallax.mjs.
+function CommercialProductions() {
+  const sendProgress = (event) => {
+    const video = event.currentTarget;
+    if (!video.duration) return;
+    const share = video.currentTime / video.duration;
+    if (share >= 0.5) window.zigTrack?.('video_progress', { video_title: 'PARALLAX', video_percent: 50 }, 'parallax:50');
+  };
+  return (
+    <section
+      className="section creative-work"
+      id="commercial-productions"
+      aria-label="Commercial productions"
+      tabIndex={-1}
+    >
+      <article className="gmerica" id="parallax" aria-labelledby="parallax-title">
+        <header className="gmerica__head">
+          <p className="section-kicker">Commercial production · Product film</p>
+          <h2 id="parallax-title">PARALLAX</h2>
+          <p className="gmerica__identity">{parallax.edition} · 12 s · 9:16</p>
+        </header>
+
+        <figure className="gmerica__poster">
+          <video
+            src={parallax.path}
+            poster={parallax.poster}
+            width={parallax.video.width}
+            height={parallax.video.height}
+            controls
+            playsInline
+            preload="metadata"
+            controlsList="nodownload"
+            aria-label="PARALLAX, music and mechanical Foley edition"
+            onPlay={() => window.zigTrack?.('video_start', { video_title: 'PARALLAX' }, 'parallax:start')}
+            onTimeUpdate={sendProgress}
+            onEnded={() => window.zigTrack?.('video_complete', { video_title: 'PARALLAX' }, 'parallax:complete')}
+          />
+          <figcaption>
+            <span>Obsidian &amp; Ruby, with an original score and mechanical Foley</span>
+            <span aria-hidden="true">9:16</span>
+          </figcaption>
+        </figure>
+
+        <div className="gmerica__body">
+          <p className="gmerica__lede">
+            A twelve-second product film for a mechanical watch: the aperture turns, the ruby surfaces,
+            and every gear and escapement is scored by hand.
+          </p>
+          <div className="hero-actions">
+            <a
+              className="button button-primary"
+              href="#contact"
+              data-track="hire_click"
+              data-track-label="Hire ENM Studio"
+              data-track-location="parallax"
+            >
+              Hire ENM Studio
+            </a>
+            <a
+              className="button button-outline"
+              href={publicManifest.experience.url}
+              data-track="enter_experience"
+              data-track-label="Enter the Experience"
+              data-track-location="parallax"
+            >
+              {publicManifest.experience.label}
+            </a>
+          </div>
+        </div>
+      </article>
     </section>
   );
 }
@@ -1151,6 +1241,21 @@ function App() {
   // Preview loops pause behind any modal.
   const loopsPaused = Boolean(reelProject || selectedProject);
 
+  // The chamber and the reel are this page's in-app views: one virtual page view per open view.
+  useEffect(() => {
+    if (selectedProject) {
+      window.zigTrack?.('page_view', {
+        page_path: `/work/${selectedProject.id}/details`,
+        page_title: `${selectedProject.name} · The Ziggurat`,
+      });
+    }
+  }, [selectedProject]);
+  useEffect(() => {
+    if (reelProject) {
+      window.zigTrack?.('video_start', { video_title: reelProject.name }, `reel:${reelProject.id}`);
+    }
+  }, [reelProject]);
+
   return (
     <>
       <a className="skip-link" href="#latest-creative-work">
@@ -1159,6 +1264,7 @@ function App() {
       <SiteHeader />
       <main>
         <Hero />
+        <CommercialProductions />
         <LatestCreativeWork />
         <BehindTheBuild />
         <CreativeApplications />
